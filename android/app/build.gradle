@@ -1,0 +1,12 @@
+plugins { id 'com.android.application' version '8.7.3' }
+android {
+    namespace 'com.orionkine.quadruped'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.orionkine.quadruped'
+        minSdk 31
+        targetSdk 34
+        versionCode 4
+        versionName '2.2'
+    }
+}
