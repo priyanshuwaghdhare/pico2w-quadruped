@@ -44,3 +44,9 @@ Pico 2 W quadruped robot with Bluetooth control, Android app, servo calibration,
 | Rear-right knee | GP7 | 10 |
 | Rear-left hip | GP8 | 11 |
 | Rear-left knee | GP9 | 12 |
+
+## Licensing
+
+- The firmware, Android app source, and servo calibration scripts are licensed under the [MIT License](LICENSE).
+- Original hardware designs are licensed under the [CERN Open Hardware Licence Version 2 – Permissive](hardware/LICENSE).
+- Third-party models and component graphics retain their respective licenses and notices.
