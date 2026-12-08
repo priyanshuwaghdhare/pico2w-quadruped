@@ -1,6 +1,40 @@
 # pico2w-quadruped
 Pico 2 W quadruped robot with Bluetooth control, Android app, servo calibration, CAD files, and wiring diagrams.
 
+## Robot Overview
+
+<p align="center">
+  <img src="media/robot-front.jpeg" width="450" alt="Quadruped robot front view">
+</p>
+
+<p align="center">
+  <img src="media/robot-side.jpeg" width="300" alt="Side view">
+  <img src="media/robot-top.jpeg" width="300" alt="Top view">
+</p>
+
+## Mechanical Design
+
+The quadruped features a custom 3D-printed mechanical structure with four legs and eight servo-actuated joints.
+
+<p align="center">
+  <img src="media/cad-assembly.png" width="700" alt="Quadruped CAD assembly">
+</p>
+
+[Download mechanical CAD files](hardware/cad/)
+
+## Android Control Application
+
+The Quadruped Remote application provides Bluetooth-based wireless control of the robot through an Android smartphone.
+
+<p align="center">
+  <img src="media/app-control.jpeg" width="280" alt="Android control application">
+</p>
+
+- [Download Android APK](https://github.com/priyanshuwaghdhare/pico2w-quadruped/releases)
+- [Android application source code](android/)
+
+
+
 ## Components used
 
 | Component | Quantity | Purpose |
